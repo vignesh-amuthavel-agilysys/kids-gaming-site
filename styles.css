@@ -1,0 +1,56 @@
+/* Base styles for Kids Gaming Site */
+:root {
+  --primary: #4fc3f7;
+  --accent: #ffb74d;
+  --bg: #f9fbe7;
+  --text: #263238;
+  --radius: 1.2em;
+  --font-main: 'Comic Sans MS', 'Comic Neue', cursive, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background: var(--bg);
+  color: var(--text);
+}
+header, footer {
+  background: var(--primary);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 1em;
+  margin: 1em;
+}
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1em;
+  padding: 1em;
+}
+@media (min-width: 600px) {
+  main {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+button, .game-card {
+  border-radius: var(--radius);
+  font-size: 1.2em;
+  padding: 0.8em 1.2em;
+  background: var(--accent);
+  color: var(--text);
+  border: none;
+  margin: 0.5em 0;
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+button:focus, .game-card:focus {
+  outline: 2px solid var(--primary);
+  box-shadow: 0 0 0 4px #fffde7;
+}
+#logo {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--accent);
+  object-fit: contain;
+}
+/* TODO: student exercise - add more styles for games and countdown */

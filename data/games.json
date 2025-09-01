@@ -1,0 +1,15 @@
+{
+  "title": "Kids Gaming Site",
+  "tagline": "Fun games for curious minds!",
+  "countdown": "10 days",
+  "games": [
+    {
+      "name": "Math Quest",
+      "description": "Solve math puzzles and unlock new levels!"
+    },
+    {
+      "name": "Word Wizard",
+      "description": "Test your vocabulary and spelling skills!"
+    }
+  ]
+}
